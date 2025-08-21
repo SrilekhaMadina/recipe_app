@@ -1,0 +1,119 @@
+:root {
+  --muted: #666;
+  --card: #fff;
+  --bg: #f6f7fb;
+}
+body {
+  font-family:
+    Inter,
+    system-ui,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    'Helvetica Neue',
+    Arial;
+  background: var(--bg);
+  margin: 0;
+  padding: 16px;
+  color: #111;
+}
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+h1 {
+  margin: 0 0 12px 0;
+}
+.card {
+  background: var(--card);
+  padding: 12px;
+  border-radius: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+.filterRow {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 8px;
+  margin-bottom: 12px;
+}
+.filterRow input {
+  padding: 8px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+}
+.tableWrap {
+  overflow-x: auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.table th,
+.table td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #f1f1f6;
+}
+.row:hover {
+  background: #f9fafb;
+  cursor: pointer;
+}
+.truncate {
+  max-width: 300px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.empty {
+  padding: 20px;
+  text-align: center;
+  color: var(--muted);
+}
+.pager {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 12px;
+}
+.drawer {
+  width: 420px;
+  max-width: 92vw;
+  background: white;
+  height: 100vh;
+  position: fixed;
+  right: 0;
+  top: 0;
+  box-shadow: -12px 0 30px rgba(20, 20, 40, 0.08);
+  padding: 18px;
+  overflow: auto;
+}
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.2);
+}
+.kv {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  gap: 8px;
+  margin: 8px 0;
+}
+.k {
+  color: var(--muted);
+}
+.muted {
+  color: var(--muted);
+}
+.stars {
+  color: #f5b735;
+  font-size: 14px;
+}
+.nutrition table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.nutrition td,
+.nutrition th {
+  padding: 6px;
+  border-bottom: 1px solid #f4f4f8;
+}
